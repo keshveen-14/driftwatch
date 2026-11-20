@@ -1,0 +1,802 @@
+{
+ "n_seeds": 6,
+ "drift_start_week": 10,
+ "model": {
+  "concept_only|hgb": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8054,
+    "ci95": 0.003,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8122,
+    "ci95": 0.0026,
+    "retrains": 2.0
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "concept_only|logreg": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6735,
+    "ci95": 0.0056,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8163,
+    "ci95": 0.0044,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6735,
+    "ci95": 0.0056,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8265,
+    "ci95": 0.002,
+    "retrains": 2.2
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.67,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "concept_only|rf": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.7039,
+    "ci95": 0.0078,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8126,
+    "ci95": 0.0032,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.7039,
+    "ci95": 0.0078,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8155,
+    "ci95": 0.003,
+    "retrains": 2.2
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.17,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|hgb": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6888,
+    "ci95": 0.0094,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8409,
+    "ci95": 0.0027,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|logreg": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6799,
+    "ci95": 0.0053,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8394,
+    "ci95": 0.0023,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8486,
+    "ci95": 0.0019,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8486,
+    "ci95": 0.0019,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.83,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|rf": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.708,
+    "ci95": 0.0145,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.844,
+    "ci95": 0.0021,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8451,
+    "ci95": 0.0018,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8451,
+    "ci95": 0.0018,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.5,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  }
+ },
+ "threshold": {
+  "concept_only|default": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8054,
+    "ci95": 0.003,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8122,
+    "ci95": 0.0026,
+    "retrains": 2.0
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "concept_only|min_features=1": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8054,
+    "ci95": 0.003,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8122,
+    "ci95": 0.0026,
+    "retrains": 2.0
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "concept_only|min_features=3": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8054,
+    "ci95": 0.003,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8122,
+    "ci95": 0.0026,
+    "retrains": 2.0
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "concept_only|perf_tolerance=0.02": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8054,
+    "ci95": 0.003,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8122,
+    "ci95": 0.0039,
+    "retrains": 2.7
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.67,
+    "false_alarm_weeks_per_run": 0.167
+   }
+  },
+  "concept_only|perf_tolerance=0.06": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8054,
+    "ci95": 0.003,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8063,
+    "ci95": 0.0078,
+    "retrains": 1.8
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.33,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "concept_only|psi_threshold=0.05": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8054,
+    "ci95": 0.003,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8122,
+    "ci95": 0.0026,
+    "retrains": 2.0
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "concept_only|psi_threshold=0.25": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8054,
+    "ci95": 0.003,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.6774,
+    "ci95": 0.0068,
+    "retrains": 0.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8122,
+    "ci95": 0.0026,
+    "retrains": 2.0
+   },
+   "feature_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|default": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6888,
+    "ci95": 0.0094,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8409,
+    "ci95": 0.0027,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|min_features=1": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6888,
+    "ci95": 0.0094,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8409,
+    "ci95": 0.0027,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|min_features=3": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6888,
+    "ci95": 0.0094,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8409,
+    "ci95": 0.0027,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8432,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8432,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|perf_tolerance=0.02": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6888,
+    "ci95": 0.0094,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8409,
+    "ci95": 0.0027,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.2
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.67,
+    "false_alarm_weeks_per_run": 0.167
+   }
+  },
+  "mixed|perf_tolerance=0.06": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6888,
+    "ci95": 0.0094,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8409,
+    "ci95": 0.0027,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.5,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|psi_threshold=0.05": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6888,
+    "ci95": 0.0094,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8409,
+    "ci95": 0.0027,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8431,
+    "ci95": 0.0023,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|psi_threshold=0.25": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.6888,
+    "ci95": 0.0094,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8409,
+    "ci95": 0.0027,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8451,
+    "ci95": 0.0026,
+    "retrains": 2.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8451,
+    "ci95": 0.0026,
+    "retrains": 2.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  }
+ },
+ "size": {
+  "mixed|0.5": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.8441,
+    "ci95": 0.0033,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8502,
+    "ci95": 0.0018,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8492,
+    "ci95": 0.0023,
+    "retrains": 1.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8492,
+    "ci95": 0.0023,
+    "retrains": 1.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 2.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|1.0": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.8411,
+    "ci95": 0.0051,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.857,
+    "ci95": 0.0014,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8569,
+    "ci95": 0.0018,
+    "retrains": 2.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8569,
+    "ci95": 0.0018,
+    "retrains": 2.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 1.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 0.0,
+    "mean_weeks_to_detect": null,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|1.5": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.8341,
+    "ci95": 0.011,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8657,
+    "ci95": 0.0014,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8664,
+    "ci95": 0.0008,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8664,
+    "ci95": 0.0008,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 0.167,
+    "mean_weeks_to_detect": 8.0,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  },
+  "mixed|2.0": {
+   "n": 6,
+   "frozen": {
+    "post_drift_auc": 0.8254,
+    "ci95": 0.0183,
+    "retrains": 0.0
+   },
+   "scheduled": {
+    "post_drift_auc": 0.8794,
+    "ci95": 0.0023,
+    "retrains": 6.0
+   },
+   "drift_triggered": {
+    "post_drift_auc": 0.8784,
+    "ci95": 0.0019,
+    "retrains": 3.0
+   },
+   "hybrid": {
+    "post_drift_auc": 0.8784,
+    "ci95": 0.0019,
+    "retrains": 3.0
+   },
+   "feature_detector": {
+    "detection_rate": 1.0,
+    "mean_weeks_to_detect": 0.0,
+    "false_alarm_weeks_per_run": 0.0
+   },
+   "performance_detector": {
+    "detection_rate": 0.333,
+    "mean_weeks_to_detect": 4.5,
+    "false_alarm_weeks_per_run": 0.0
+   }
+  }
+ }
+}
